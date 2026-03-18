@@ -70,7 +70,7 @@ A aplicação consome a API pelo caminho local `/api/` antes de realizar um "fal
 
 1. **Clone do Repositório**
    ```sh
-   git clone <SEU_REPOSITORIO>
+   git clone https://github.com/Quelmy/-Qualis-Compass---Consulta-de-Peri-dicos-CAPES-TESTE.git
    cd qualis-compass-main
    ```
 
